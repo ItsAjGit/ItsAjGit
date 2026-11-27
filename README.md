@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @ItsAjGit
-- 👀 I’m interested in ... Python
-- 🌱 I’m currently learning ... python
-- 💞️ I’m looking to collaborate on ... Python Projects
+- 👀 I’m interested in ... coding and how to code
+- 🌱 I’m currently learning ... To keep up with market demand
+- 💞️ I’m looking to collaborate on ... Projects which are attractive and unique
 - 📫 How to reach me ... ankur.16.jsl.ping@gmail.com
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ... Learn More Stress Less
